@@ -1,0 +1,65 @@
+/* Bundled Inter Variable v4.1 — zero external requests, works under X's CSP */
+@font-face {
+  font-family: "InterX";
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url("chrome-extension://__MSG_@@extension_id__/fonts/InterVariable.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "InterX";
+  font-style: italic;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url("chrome-extension://__MSG_@@extension_id__/fonts/InterVariable-Italic.woff2") format("woff2");
+}
+
+/* Also alias X's own font families so canvas / shadow / direct refs resolve to Inter */
+@font-face {
+  font-family: "TwitterChirp";
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url("chrome-extension://__MSG_@@extension_id__/fonts/InterVariable.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "TwitterChirp";
+  font-style: italic;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url("chrome-extension://__MSG_@@extension_id__/fonts/InterVariable-Italic.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "TwitterChirpExtendedHeavy";
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url("chrome-extension://__MSG_@@extension_id__/fonts/InterVariable.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "TwitterChirpExtendedHeavy";
+  font-style: italic;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url("chrome-extension://__MSG_@@extension_id__/fonts/InterVariable-Italic.woff2") format("woff2");
+}
+
+html,
+body {
+  font-optical-sizing: auto;
+}
+
+/* Override all UI, timeline, article, modal, and input fonts while keeping code blocks monospace */
+:root,
+html,
+body,
+html body *:not(code):not(pre):not(kbd):not(samp):not(code *):not(pre *),
+html body *:not(code):not(pre):not(kbd):not(samp):not(code *):not(pre *)::before,
+html body *:not(code):not(pre):not(kbd):not(samp):not(code *):not(pre *)::after,
+html body *::placeholder {
+  font-family: "InterX", "Segoe UI Emoji", "Apple Color Emoji", "Noto Color Emoji", system-ui, sans-serif !important;
+}

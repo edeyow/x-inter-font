@@ -1,0 +1,36 @@
+{
+  "manifest_version": 3,
+  "name": "X Inter Font",
+  "version": "1.0.0",
+  "description": "Replaces all fonts on X (x.com / twitter.com) with Inter Variable.",
+  "default_locale": "en",
+  "content_scripts": [
+    {
+      "matches": [
+        "https://x.com/*",
+        "https://*.x.com/*",
+        "https://twitter.com/*",
+        "https://*.twitter.com/*"
+      ],
+      "css": [
+        "inter.css"
+      ],
+      "run_at": "document_start",
+      "all_frames": true
+    }
+  ],
+  "web_accessible_resources": [
+    {
+      "resources": [
+        "fonts/InterVariable.woff2",
+        "fonts/InterVariable-Italic.woff2"
+      ],
+      "matches": [
+        "https://x.com/*",
+        "https://*.x.com/*",
+        "https://twitter.com/*",
+        "https://*.twitter.com/*"
+      ]
+    }
+  ]
+}
